@@ -1,0 +1,2 @@
+{ "name": "copper-cathedral-botarena", "private": true, "type": "module",
+  "scripts": { "test": "node --test test/engine.test.mjs", "serve": "node serve.ts" } }

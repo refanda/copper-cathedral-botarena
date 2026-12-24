@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena.png", "query": "?shot=arena&seed=77&a=marge&b=monolith&order=10" },
+  { "name": "2-replay.png", "query": "?shot=replay&seed=77&a=marge&b=monolith&order=10&forkOrder=3&forkBid=18" },
+  { "name": "3-league.png", "query": "?shot=league" },
+  { "name": "4-versions.png", "query": "?shot=versions" }
+]
